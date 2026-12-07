@@ -622,16 +622,19 @@ footer {
 
 .quest-arrow {
   display: block;
-  width: 24px;
-  height: 18px;
+  width: 32px;
+  height: 20px;
   overflow: visible;
-  fill: var(--ink);
-  animation: quest-arrow 0.7s steps(2, jump-none) infinite;
+  animation: quest-arrow 0.6s steps(2, jump-none) infinite;
 }
 
+.quest-arrow-line { fill: #1c1820; }
+.quest-arrow-glove { fill: #f6f2ea; }
+.quest-arrow-shade { fill: #b6aec4; }
+
 @keyframes quest-arrow {
-  from { transform: translateX(0); }
-  to { transform: translateX(4px); }
+  from { transform: translateX(-2px); }
+  to { transform: translateX(2px); }
 }
 
 .quest-sprite {
