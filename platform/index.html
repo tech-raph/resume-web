@@ -3,8 +3,8 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>UI &amp; Web Systems · Raphael Ferreira</title>
-    <meta name="description" content="Raphael’s interface and systems work: TypeScript, React, Next.js, usable and fast UIs, secure authentication and access control, testing, and CI/CD.">
+    <title>Reliable Systems · Raphael Ferreira</title>
+    <meta name="description" content="Raphael’s systems work on GoDaddy’s Identity platform: architecture, observability, test and release engineering, reusable APIs and docs, and five-nines availability.">
     <link rel="canonical" href="https://raph.tech/platform/">
     <meta name="theme-color" content="#131311">
     <meta name="theme-color" content="#f6f3ec" media="(prefers-color-scheme: light)">
@@ -16,44 +16,56 @@
     <div class="page">
       <p class="page-back"><a href="../index.html">← Back to home</a></p>
       <main id="content" tabindex="-1">
-        <h1 class="page-title">UI &amp; Web Systems</h1>
+        <h1 class="page-title">Reliable Systems</h1>
         <div class="prose" style="margin-top: 1.25rem;">
-          <p>Production interface work on GoDaddy’s Identity platform: TypeScript, React, and Next.js, with attention to usability, performance, and access control.</p>
+          <p>Seven years as a senior engineer on GoDaddy’s Identity platform, which served 20.4 million users and 83 million monthly SSO sessions. The interfaces were the visible part. Most of the work was keeping the system underneath them fast, observable, and safe to change.</p>
 
-          <h2>Delivery stack</h2>
+          <h2>Architecture</h2>
           <ul>
-            <li>TypeScript, React, and Next.js</li>
-            <li>Reusable UI libraries</li>
-            <li>HTML, CSS, and accessible front-end</li>
-            <li>APIs and self-serve integration docs</li>
-            <li>Testing and CI/CD</li>
-            <li>Prototyping</li>
-            <li>Browser performance</li>
-            <li>Logging, monitoring, and production operations</li>
-            <li>AWS (ECS)</li>
-            <li>Python, alongside coursework in machine learning and reinforcement learning</li>
+            <li>Led the split of a legacy OpenStack Python Django monolith into separate UI and API services</li>
+            <li>Ran a phased cutover onto an AWS ECS Next.js application with server-side rendering, without a big-bang switch</li>
+            <li>Defined the APIs for second-factor authentication and for SSO Deck, a context-preserving login system</li>
           </ul>
 
-          <h2>Identity Platform work</h2>
+          <h2>Observability and operations</h2>
           <ul>
-            <li>Defined Second Factor Authentication and SSO Deck usage APIs</li>
-            <li>SSO Deck adopted across several product surfaces, including CRM and login</li>
-            <li>Wrote self-serve integration docs so other teams could adopt them on their own</li>
-            <li>Led the migration of Identity UI assets to AWS and split the legacy OpenStack Python Django monolith into microservices, separating UI from API, with a phased cutover onto an AWS ECS Next.js app with server-side rendering</li>
+            <li>Owned production monitoring and alerting for the platform</li>
+            <li>Built Kibana dashboards to track service performance and report it to leadership</li>
+            <li>Added incident-count filters to the dashboards to pinpoint root causes and notify on-call channels</li>
+            <li>Investigated logs to find common factors behind failures and, with the Network and Risk teams, mitigate denial-of-service traffic</li>
+            <li>Resolved over a thousand production incidents on call</li>
+          </ul>
+
+          <h2>Testing and release</h2>
+          <ul>
+            <li>Moved testing from the main branch to feature branches, with unit, integration, and UI suites</li>
+            <li>Redefined smoke tests after merge and after production deploys to be minimal and valuable</li>
+            <li>Added a merge queue, so quality failures stopped blocking deployments chaotically</li>
+            <li>Set a team review policy for test coverage and established pre-activation checks before features went live</li>
+            <li>Removed outdated tests and redefined what makes a test useful, to keep the suite worth its deploy time</li>
+          </ul>
+
+          <h2>Reusable tools for other teams</h2>
+          <ul>
+            <li>Wrote self-serve integration docs so partner teams could adopt SSO Deck without waiting on Identity</li>
+            <li>Four teams integrated it: checkout, CRM, Front of Site, and productivity login</li>
+            <li>Built reusable React authentication libraries, with tests, monitoring, and docs, in the earlier São Paulo years</li>
           </ul>
 
           <h2>Outcomes</h2>
           <ul>
-            <li>Context-preserving login without full-page redirects via SSO Deck</li>
-            <li>In-page access from 15–20 seconds to about 2 via SSO Deck</li>
-            <li>Login and security page load times from about 4 seconds to about 1</li>
-            <li>Availability from about 98% to five nines</li>
+            <li>SSO availability from about 98% to five nines</li>
+            <li>Critical production incidents from 6 a month to 1 every 2 months</li>
+            <li>Login and security page loads from about 4 seconds to about 1</li>
+            <li>CRM in-page account access from 15–20 seconds to about 2</li>
+            <li>Recognized with GoDaddy Performance (2021), Availability (2022), and Quality (2023) Improvement Awards</li>
           </ul>
 
-          <h2>Operations</h2>
+          <h2>Tools</h2>
           <ul>
-            <li>Owned production operations: monitoring, alerts, and performance dashboards shared with leadership</li>
-            <li>Worked with Risk and Network on suspicious-login pivots and SSO denial-of-service defenses</li>
+            <li>Production: Python and Django, TypeScript, React, Next.js, HTML and CSS, APIs, AWS (ECS), CI/CD and testing, Kibana, Akamai</li>
+            <li>Agent-assisted development with Cursor and Claude</li>
+            <li>Scientific computing, from current M.S. coursework: NumPy, pandas, PyTorch, Matplotlib</li>
           </ul>
 
           <p class="detail"><a href="../index.html#experience-heading">See Experience on the home page</a> for the full timeline.</p>
